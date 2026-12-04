@@ -1,0 +1,120 @@
+
+/* Regla 1: Aplicamos la fuente Roboto a toda la página */
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Regla 2: Quitamos el margen y dejamos espacio a los lados */
+body {
+    margin: 0;
+    padding: 0 20%;
+}
+
+/* Regla 3: Centramos, subrayamos y cambiamos el color del título */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/* Regla 4: Cambiamos el color de los elementos con selector */
+.selector {
+    color: lightcyan;
+}
+
+/* Regla 5: Damos espacio y un borde redondeado al bloque selectors */
+.selectors {
+    padding: 5%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Regla 6: Cambiamos el color del elemento con ID universal */
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* Regla 7: Ponemos fondo, espacio y bordes redondeados a estos títulos */
+h2.selector,
+h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+/* Regla 8: Ponemos las palabras span en negrita, con fondo negro y texto blanco */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* Regla 9: Quitamos el subrayado de los enlaces dentro de los li */
+li > a {
+    text-decoration: none;
+}
+
+/* Regla 10: Damos fondo, espacio y bordes redondeados a los h3 */
+h3 {
+    background-color: rgba(0, 139, 139, 0.5);
+    padding: 0.5px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Regla 11: Hacemos que los div dentro de gallery ocupen todo el ancho */
+#gallery div {
+    width: 100%;
+}
+
+/* Ajustamos el tamaño y el borde de las imágenes */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Damos formato general a la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    border: 1px solid rgba(0, 139, 139, 0.35);
+    background-color: #ffffff;
+}
+
+/* Damos formato a los encabezados de la tabla */
+thead th {
+    text-align: left;
+    padding: 10px 12px;
+    font-weight: 700;
+    color: #111111;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* Damos formato a las celdas de la tabla */
+tbody td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e6e6e6;
+    vertical-align: top;
+    color: #111111;
+}
+
+/* Cambiamos el fondo de las filas impares */
+tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+/* Ponemos en cursiva y subrayamos los nombres de los selectores */
+td.sel-name {
+    font-style: italic;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+/* Destacamos los ejemplos de la tabla */
+td.sel-example {
+    font-weight: 500;
+    white-space: nowrap;
+}

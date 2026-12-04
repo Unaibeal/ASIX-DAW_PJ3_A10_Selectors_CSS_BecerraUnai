@@ -1,62 +1,146 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+    <!-- Configuración básica de la página -->
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icono que aparece en la pestaña del navegador -->
+    <link rel="icon" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/code.svg" type="image/svg+xml">
+
     <title>CSS Selectors</title>
+
+    <!-- Conectamos Google Fonts para utilizar la fuente Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Enlazamos el archivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
+<!-- Regla 2: Aplicamos margen 0 y espacio a los lados de la página -->
 <body>
+
+    <!-- Regla 3: Título principal centrado, subrayado y de color darkcyan -->
     <h1>CSS Selectors</h1>
     <p>A CSS selector selects the HTML element(s) you want to style.</p>
+
+    <!-- Regla 5: Bloque con espacio interior, borde y esquinas redondeadas -->
     <div class="selectors">
         <h2>CSS Selectors</h2>
         <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
         <p>We can divide CSS selectors into five categories:</p>
+
+        <!-- Lista con los diferentes tipos de selectores CSS -->
         <ul>
             <li>Simple selectors (select elements based on name, id, class)</li>
-            <li>Combinator selectors (select elements based on a specific relationship between them)</li>
-            <li>Pseudo-class selectors (select elements based on a certain state)
+
+            <!-- Regla 9: Enlaces sin subrayado dentro de los elementos li -->
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp" target="_blank">Combinator selectors</a> (select elements based on a specific relationship between them)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp" target="_blank">Pseudo-class selectors</a> (select elements based on a certain state)
             </li>
-            <li>Pseudo-elements selectors (select and style a part of an element)</li>
-            <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp" target="_blank">Pseudo-elements selectors</a> (select and style a part of an element)</li>
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp" target="_blank">Attribute selectors</a> (select elements based on an attribute or attribute value)</li>
         </ul>
     </div>
+
     <hr>
+
+    <!-- Reglas 4, 7 y 8: Aplicamos estilos a los títulos y a las palabras span -->
     <h2 class="selector">The CSS <span>element</span> Selector</h2>
     <p>The element selector selects HTML elements based on the element <span>name</span> (body, p, h1, h5, a, div, etc.).</p>
+
     <hr>
+
+    <!-- Reglas 4, 7 y 8: Estilos para el título y las palabras destacadas -->
     <h2 class="selector">The CSS <span>id</span> Selector</h2>
     <p>The id selector uses the id attribute of an HTML element to select a specific element.</p>
     <p>The id of an element is unique within a page, so the id selector is used to select one unique element!</p>
     <p>To select an element with a specific id, write a hash <span>(#)</span> character, followed by the id of the element.</p>
+
     <hr>
+
+    <!-- Reglas 4, 7 y 8: Aplicamos los estilos de clase y span -->
     <h2 class="selector">The CSS <span>class</span> Selector</h2>
     <p>The class selector selects HTML elements with a specific class attribute.</p>
     <p>To select elements with a specific class, write a period <span>(.)</span> character, followed by the class name.</p>
+
     <hr>
 
+    <!-- Reglas 6, 7 y 8: Estilos para el selector universal -->
     <h2 id="universal">The CSS <span>Universal</span> Selector</h2>
     <p>The universal selector <span>(*)</span> selects all HTML elements on the page.</p>
 
+    <!-- Enlace para probar los diferentes selectores CSS -->
     <div>
         <p>Use our <a href="https://www.w3schools.com/cssref/trysel.asp" target="_blank">CSS Selector Tester</a> to demonstrate the different selectors. </p>
     </div>
+
     <hr>
 
+    <!-- Reglas 10 y 11: Galería con títulos e imágenes que ocupan todo el ancho -->
     <div id="gallery">
         <div>
             <h3>CSS Syntax</h3>
-            <img src="./resources/regla_css.jpg" alt="">
+
+            <!-- Imagen con la sintaxis básica de CSS -->
+            <img src="img1.png" alt="">
         </div>
+
+        <!-- Tabla con los selectores CSS simples que aparecen en la maqueta -->
         <div>
             <h3>All CSS Simple Selectors</h3>
-            <img src="./resources/selectors.png" alt="">
+
+            <table>
+                <thead>
+                    <!-- Encabezados de las tres columnas -->
+                    <tr>
+                        <th>Selector</th>
+                        <th>Example</th>
+                        <th>Example description</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Ejemplos de los diferentes selectores -->
+                    <tr>
+                        <td class="sel-name">#id</td>
+                        <td class="sel-example">#firstname</td>
+                        <td>Selects the element with id="firstname"</td>
+                    </tr>
+                    <tr>
+                        <td class="sel-name">.class</td>
+                        <td class="sel-example">.intro</td>
+                        <td>Selects all elements with class="intro"</td>
+                    </tr>
+                    <tr>
+                        <td class="sel-name">element.class</td>
+                        <td class="sel-example">p.intro</td>
+                        <td>Selects only &lt;p&gt; elements with class="intro"</td>
+                    </tr>
+                    <tr>
+                        <td class="sel-name">*</td>
+                        <td class="sel-example">*</td>
+                        <td>Selects all elements</td>
+                    </tr>
+                    <tr>
+                        <td class="sel-name">element</td>
+                        <td class="sel-example">p</td>
+                        <td>Selects all &lt;p&gt; elements</td>
+                    </tr>
+                    <tr>
+                        <td class="sel-name">element,element, ...</td>
+                        <td class="sel-example">div, p</td>
+                        <td>Selects all &lt;div&gt; elements and all &lt;p&gt; elements</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
     </div>
 
 </body>
-
 </html>
